@@ -1,16 +1,14 @@
-## Hi there 👋
+# div-void
 
-<!--
-**div-void/div-void** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building AI tools and apps from Morocco.
 
-Here are some ideas to get you started:
+## Projects
+- **STIP** — AI research workspace: multi-model chat, deep research with citations, document analysis
+- **Midad** — local-first classroom presentation platform (Kotlin + FastAPI)
+- **APK Distributor** — local-network Android APK sharing with QR access
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Python · FastAPI · Kotlin · Jetpack Compose · JavaScript · React · Linux
+
+## Interests
+AI agents · cybersecurity · operating systems · networking
